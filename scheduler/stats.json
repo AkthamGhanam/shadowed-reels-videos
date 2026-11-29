@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:03:49.840158+00:00",
+ "updated": "2026-11-29T01:16:44.267420+00:00",
  "videos": {
   "0PF9GMIhQiw": {
    "title": "VANISHED | 19 Minutes: The Disappearance of Maura Murray",
@@ -127,7 +127,7 @@
    "privacy": "public",
    "publishAt": null,
    "duration": "PT1M1S",
-   "views": 236,
+   "views": 237,
    "likes": 6,
    "comments": 1
   },
@@ -297,7 +297,7 @@
    "privacy": "public",
    "publishAt": null,
    "duration": "PT53S",
-   "views": 531,
+   "views": 532,
    "likes": 19,
    "comments": 2
   },
@@ -327,7 +327,7 @@
    "privacy": "public",
    "publishAt": null,
    "duration": "PT51S",
-   "views": 21,
+   "views": 22,
    "likes": 1,
    "comments": 1
   },
@@ -367,7 +367,7 @@
    "privacy": "public",
    "publishAt": null,
    "duration": "PT53S",
-   "views": 1141,
+   "views": 1142,
    "likes": 36,
    "comments": 3
   },
@@ -377,7 +377,7 @@
    "privacy": "public",
    "publishAt": null,
    "duration": "PT43S",
-   "views": 230,
+   "views": 231,
    "likes": 3,
    "comments": 1
   },
@@ -387,7 +387,7 @@
    "privacy": "public",
    "publishAt": null,
    "duration": "PT49S",
-   "views": 1048,
+   "views": 1052,
    "likes": 29,
    "comments": 1
   },
@@ -407,17 +407,17 @@
    "privacy": "public",
    "publishAt": null,
    "duration": "PT53S",
-   "views": 71,
-   "likes": 0,
-   "comments": 0
+   "views": 907,
+   "likes": 15,
+   "comments": 1
   },
   "5OQvpTB0g-0": {
    "title": "FEARS EXPLAINED | Why an Almost Human Face Makes You Want to Run",
-   "publishedAt": "2026-11-25T02:30:40Z",
-   "privacy": "private",
-   "publishAt": "2026-11-29T01:00:00Z",
+   "publishedAt": "2026-11-29T01:00:09Z",
+   "privacy": "public",
+   "publishAt": null,
    "duration": "PT44S",
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0
   },
@@ -433,13 +433,13 @@
   },
   "9cQ_0Bzg6Cs": {
    "title": "REAL HORROR | Salem, 1692: The Town That Hanged Its Own Neighbors",
-   "publishedAt": "2026-11-27T13:27:48Z",
-   "privacy": "private",
-   "publishAt": "2026-11-28T21:00:00Z",
+   "publishedAt": "2026-11-28T21:00:23Z",
+   "privacy": "public",
+   "publishAt": null,
    "duration": "PT7M28S",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   "2fXSqt5nYcY": {
    "title": "REAL HORROR | The Night America Thought Martians Had Landed",
